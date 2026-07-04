@@ -1,0 +1,41 @@
+{
+  "roc_auc": 0.9998,
+  "precision_class1": 0.9481,
+  "recall_class1": 0.991,
+  "f1_class1": 0.969,
+  "confusion_matrix": [
+    [
+      2315,
+      12
+    ],
+    [
+      2,
+      219
+    ]
+  ],
+  "n_train": 7672,
+  "n_test": 2548,
+  "feature_importance": {
+    "vibration_delta_7d": 0.3424,
+    "temperature_delta_7d": 0.1393,
+    "vibration_mm_s": 0.1111,
+    "pressure_delta_7d": 0.1108,
+    "vibration_roll_mean_3d": 0.0597,
+    "vibration_roll_mean_7d": 0.0462,
+    "oil_pressure_psi": 0.0334,
+    "pressure_roll_mean_3d": 0.0275,
+    "run_hours_since_maint": 0.0241,
+    "temperature_c": 0.0201,
+    "pressure_roll_mean_7d": 0.0194,
+    "temperature_roll_mean_3d": 0.019,
+    "temperature_roll_mean_7d": 0.0154,
+    "temperature_roll_mean_14d": 0.0104,
+    "vibration_roll_mean_14d": 0.0095,
+    "pressure_roll_mean_14d": 0.0088,
+    "equip_Conveyor": 0.0018,
+    "equip_Crusher": 0.0006,
+    "load_cycles": 0.0002,
+    "equip_Haul Truck": 0.0001,
+    "equip_Dragline": 0.0001
+  }
+}
